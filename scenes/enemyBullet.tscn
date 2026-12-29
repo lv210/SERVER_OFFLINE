@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://das5cps6oyyic"]
+
+[ext_resource type="Texture2D" uid="uid://1ayldcu41iw0" path="res://enemyAssets/laptop/laptop_bullet.png" id="1_7goyv"]
+[ext_resource type="Script" uid="uid://dh2jdbixem0q2" path="res://scenes/enemy_bullet.gd" id="1_fibny"]
+
+[node name="enemyBullet" type="Node2D" unique_id=328378356]
+script = ExtResource("1_fibny")
+
+[node name="enemyBullet" type="Sprite2D" parent="." unique_id=2054385585]
+texture_filter = 1
+scale = Vector2(1.6081901, 1.6081901)
+texture = ExtResource("1_7goyv")
+offset = Vector2(16.5, 12.5)
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=990931015]
+position = Vector2(-13, -9)
+target_position = Vector2(27, 19)

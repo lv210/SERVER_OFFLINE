@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://db8q0lvrhnwke"]
+
+[ext_resource type="Texture2D" uid="uid://gxcps3171pvi" path="res://bgAssets/offakSLot.png" id="1_xsw34"]
+[ext_resource type="Texture2D" uid="uid://b15unok7dmbll" path="res://bgAssets/slotAnim/slotRolla1.png" id="2_5rd1j"]
+[ext_resource type="Texture2D" uid="uid://birxcgvy02h03" path="res://bgAssets/slotAnim/slotRolla2.png" id="3_o0tui"]
+[ext_resource type="Texture2D" uid="uid://c7trsb1idsnow" path="res://bgAssets/slotAnim/slotRolla3.png" id="4_c7qc4"]
+[ext_resource type="Texture2D" uid="uid://bokyd1m437slg" path="res://bgAssets/slotAnim/slotRolla4.png" id="5_rsk0j"]
+[ext_resource type="Texture2D" uid="uid://dcdcq5bgjiy88" path="res://bgAssets/slotAnim/slotRolla5.png" id="6_cuak5"]
+[ext_resource type="Texture2D" uid="uid://b2hwtdvghdhgs" path="res://bgAssets/slotAnim/slotRolla6.png" id="7_63jwi"]
+[ext_resource type="Texture2D" uid="uid://6it6o2nd6cab" path="res://bgAssets/slotAnim/slotRolla7.png" id="8_8p8u1"]
+[ext_resource type="Texture2D" uid="uid://cpgam1rvudho0" path="res://bgAssets/slotAnim/slotRolla8.png" id="9_wywit"]
+[ext_resource type="Texture2D" uid="uid://b2wocurprwnrr" path="res://bgAssets/slotAnim/slotRolla9.png" id="10_86u22"]
+[ext_resource type="Texture2D" uid="uid://djxdep7iwwqfe" path="res://bgAssets/slotAnim/bandeDaRipetere1.png" id="11_oyvf5"]
+[ext_resource type="Texture2D" uid="uid://1g7vwxrillqh" path="res://bgAssets/slotAnim/bandeDaRipetere2.png" id="12_5w6y4"]
+[ext_resource type="Texture2D" uid="uid://dst18li1l14ox" path="res://bgAssets/slotAnim/slotRolla20_1.png" id="13_6ye0t"]
+[ext_resource type="Texture2D" uid="uid://djdh6djj7qibl" path="res://bgAssets/slotAnim/slotRolla20_2FINE.png" id="14_gnsdw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tihks"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_xsw34")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_5rd1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_o0tui")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_c7qc4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rsk0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cuak5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_63jwi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8p8u1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_wywit")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_86u22")
+}],
+"loop": 0,
+"name": &"spin",
+"speed": 40.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_oyvf5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_5w6y4")
+}],
+"loop": 1,
+"name": &"spinLoop",
+"speed": 40.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"spinStopFail",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_6ye0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gnsdw")
+}],
+"loop": 0,
+"name": &"spinStopWin",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1284264211]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1536032826]
+position = Vector2(635, 198)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_tihks")
+animation = &"spin"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatedSprite2D" unique_id=612019044]

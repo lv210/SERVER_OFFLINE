@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://b11scr4ba27pl"]
+
+[ext_resource type="Script" uid="uid://dfm5dlk3xmqye" path="res://scripts/player.gd" id="1_4flbx"]
+[ext_resource type="Texture2D" uid="uid://bpwi6mmq54jlk" path="res://weaponAssets/guns/riffle_high/base.png" id="2_smehm"]
+[ext_resource type="Texture2D" uid="uid://lun37kr7qshq" path="res://weaponAssets/guns/riffle_high/reload/bigreload1.png" id="3_4r5pv"]
+[ext_resource type="Texture2D" uid="uid://bk1rp53goqipa" path="res://weaponAssets/guns/riffle_high/shootin/shootin1.png" id="3_ur7pv"]
+[ext_resource type="Texture2D" uid="uid://4b6p4oi6b84q" path="res://weaponAssets/guns/riffle_high/reload/bigreload2.png" id="4_60mlk"]
+[ext_resource type="Texture2D" uid="uid://d0ob77dl82upj" path="res://weaponAssets/guns/riffle_high/shootin/shootin2.png" id="4_y4r1p"]
+[ext_resource type="Texture2D" uid="uid://bxlfniildtrjo" path="res://weaponAssets/guns/riffle_high/shootin/shootin3.png" id="5_d2wvv"]
+[ext_resource type="Texture2D" uid="uid://dik3avbdfuyk" path="res://weaponAssets/guns/riffle_high/reload/bigreload3.png" id="5_i4ail"]
+[ext_resource type="Texture2D" uid="uid://boldpdkwlauw4" path="res://weaponAssets/guns/riffle_high/shootin/shootin4.png" id="6_3v2ag"]
+[ext_resource type="Texture2D" uid="uid://b7swrakaex8e4" path="res://weaponAssets/guns/riffle_high/reload/bigreload4.png" id="6_a38lo"]
+[ext_resource type="Texture2D" uid="uid://d4k27dpdfuyho" path="res://weaponAssets/guns/riffle_high/reload/bigreload5.png" id="7_4ni07"]
+[ext_resource type="Texture2D" uid="uid://jfpbhjqa1o48" path="res://weaponAssets/guns/riffle_high/shootin/shootin5.png" id="7_jej6c"]
+[ext_resource type="Texture2D" uid="uid://cywrbqvnc8nlv" path="res://weaponAssets/guns/riffle_high/shootin/shootin6.png" id="8_f1ej7"]
+[ext_resource type="Texture2D" uid="uid://cr4crl3rajrk4" path="res://weaponAssets/guns/riffle_high/reload/bigreload6PAUSA.png" id="8_l71n6"]
+[ext_resource type="Texture2D" uid="uid://ctevvyaqrac3k" path="res://weaponAssets/guns/riffle_high/reload/bigreload7.png" id="9_ke2ow"]
+[ext_resource type="Texture2D" uid="uid://b311umyqovsyq" path="res://weaponAssets/guns/riffle_high/reload/bigreload8.png" id="10_ujl30"]
+[ext_resource type="Texture2D" uid="uid://cpdb7ud2ym2a5" path="res://weaponAssets/guns/riffle_high/reload/bigreload9.png" id="11_31cv2"]
+[ext_resource type="Texture2D" uid="uid://cgxhb84lcx7m" path="res://weaponAssets/guns/riffle_high/reload/bigreload10.png" id="12_pf23h"]
+[ext_resource type="Texture2D" uid="uid://bwyvg5uy4x8c7" path="res://weaponAssets/guns/riffle_high/reload/bigreload11.png" id="13_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://dahp3arql8wqv" path="res://weaponAssets/guns/AMMO/riffles.both/riffle_prijectile/riffle.projectile2.png" id="20_60mlk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3vyb7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_smehm")
+}],
+"loop": 1,
+"name": &"idleRifle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_4r5pv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_60mlk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_i4ail")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_a38lo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4ni07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_l71n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ke2ow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pf23h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_dt7fs")
+}],
+"loop": 0,
+"name": &"reloadRifle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ur7pv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_y4r1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_d2wvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3v2ag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_jej6c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_f1ej7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3v2ag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_y4r1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ur7pv")
+}],
+"loop": 0,
+"name": &"shootRifle",
+"speed": 80.0
+}]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ihbif"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tihks"]
+radius = 15.0
+height = 60.0
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=508880674]
+script = ExtResource("1_4flbx")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=101734090]
+target_position = Vector2(61, 0)
+
+[node name="rifle" type="AnimatedSprite2D" parent="RayCast2D" unique_id=693406929]
+texture_filter = 1
+position = Vector2(59.000004, 0)
+scale = Vector2(1.8, 1.8)
+sprite_frames = SubResource("SpriteFrames_3vyb7")
+animation = &"reloadRifle"
+autoplay = "idleRifle"
+offset = Vector2(0, 7.5)
+flip_h = true
+
+[node name="bulletImg" type="Sprite2D" parent="RayCast2D/rifle" unique_id=1015676572]
+visible = false
+position = Vector2(19.999996, -0.5555556)
+rotation = 3.1415925
+scale = Vector2(0.5555556, 0.5555556)
+texture = ExtResource("20_60mlk")
+
+[node name="bullet" type="RayCast2D" parent="RayCast2D/rifle" unique_id=737525710]
+position = Vector2(22.777777, 0)
+target_position = Vector2(500.00006, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="RayCast2D/rifle" unique_id=784579933]
+root_node = NodePath("../../..")
+
+[node name="Area2D" type="Area2D" parent="RayCast2D/rifle" unique_id=1613598021]
+position = Vector2(-32.777782, 0)
+scale = Vector2(0.5555556, 0.5555556)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="RayCast2D/rifle/Area2D" unique_id=683718831]
+polygon = PackedVector2Array(100, 0, 1000, -50, 1000, 50)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=2050067786]
+scale = Vector2(29.999998, 29.999998)
+mesh = SubResource("CapsuleMesh_ihbif")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1430107643]
+shape = SubResource("CapsuleShape2D_tihks")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1513687854]
+limit_smoothed = true

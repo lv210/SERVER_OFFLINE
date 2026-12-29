@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://4f3anbvpt6e8"]
+
+[ext_resource type="Script" uid="uid://dn5mance8vd82" path="res://scripts/enemyspawn.gd" id="1_1kk0e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
+size = Vector2(443, 177)
+
+[node name="enemyspawn" type="Area2D" unique_id=607357189]
+scale = Vector2(3, 1.923)
+script = ExtResource("1_1kk0e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1630874402]
+shape = SubResource("RectangleShape2D_1bvp3")

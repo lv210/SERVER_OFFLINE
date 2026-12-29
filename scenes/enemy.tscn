@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://djireg04uw5yf"]
+
+[ext_resource type="Script" uid="uid://cn3uxvxc0fs82" path="res://scripts/enemy.gd" id="1_4gyqm"]
+[ext_resource type="PackedScene" uid="uid://cyb6d6syktsss" path="res://scenes/enemy_drop.tscn" id="2_j0cyh"]
+[ext_resource type="PackedScene" uid="uid://das5cps6oyyic" path="res://scenes/enemyBullet.tscn" id="3_ile5s"]
+[ext_resource type="Texture2D" uid="uid://djrvdnd26l1n" path="res://enemyAssets/laptop/laptop.png" id="15_shcg2"]
+[ext_resource type="Texture2D" uid="uid://b3xjmeb1it5ag" path="res://enemyAssets/laptop/laptop2.png" id="16_ile5s"]
+[ext_resource type="Texture2D" uid="uid://36c7ab24j8ig" path="res://enemyAssets/laptop/laptop3.png" id="17_1x4g4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_km7eu"]
+size = Vector2(35, 39)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ihbif"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_shcg2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_shcg2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ile5s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1x4g4")
+}],
+"loop": 0,
+"name": &"walk",
+"speed": 15.0
+}]
+
+[node name="enemy" type="CharacterBody2D" unique_id=508880674 groups=["enemy"]]
+script = ExtResource("1_4gyqm")
+dropScene = ExtResource("2_j0cyh")
+bulletScene = ExtResource("3_ile5s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=642367900]
+position = Vector2(0.5000005, -17.5)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_km7eu")
+
+[node name="laptop" type="AnimatedSprite2D" parent="." unique_id=1778524440]
+texture_filter = 1
+position = Vector2(0, -15)
+sprite_frames = SubResource("SpriteFrames_ihbif")
+animation = &"walk"
+autoplay = "default"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="laptop" unique_id=1009325857]
+
+[node name="RayCast2D" type="RayCast2D" parent="laptop" unique_id=1573252719]
+target_position = Vector2(200, 0)

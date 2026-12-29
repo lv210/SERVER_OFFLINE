@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://ba43cnnvxoafd"]
+
+[ext_resource type="Texture2D" uid="uid://cfo4ddr7nnaks" path="res://GUIAssets/buttonNormal.png" id="1_vsw8r"]
+[ext_resource type="Texture2D" uid="uid://ce8js2sfxnvns" path="res://GUIAssets/buttonPress.png" id="2_km7eu"]
+[ext_resource type="Texture2D" uid="uid://cgrd173myqsc8" path="res://GUIAssets/buttonHover.png" id="3_5a6dn"]
+[ext_resource type="Script" uid="uid://c6qcrjgrvtb32" path="res://scripts/button.gd" id="4_ljdde"]
+[ext_resource type="Texture2D" uid="uid://dganjar2ubj6u" path="res://GUIAssets/MENU.png" id="5_km7eu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_tihks"]
+
+[node name="Control" type="Control" unique_id=588843488]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1611433150]
+texture_filter = 1
+layout_mode = 0
+offset_left = 192.99998
+offset_top = 143.99998
+offset_right = 497.2766
+offset_bottom = 227.99998
+scale = Vector2(0.48088047, 0.48088047)
+texture_normal = ExtResource("1_vsw8r")
+texture_pressed = ExtResource("2_km7eu")
+texture_hover = ExtResource("3_5a6dn")
+stretch_mode = 5
+script = ExtResource("4_ljdde")
+
+[node name="Label" type="Label" parent="TextureButton" unique_id=1544834975]
+top_level = true
+layout_mode = 0
+offset_left = 197.0
+offset_top = 144.0
+offset_right = 335.0
+offset_bottom = 184.0
+text = ">START"
+label_settings = SubResource("LabelSettings_tihks")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Menu" type="Sprite2D" parent="." unique_id=1842416348]
+show_behind_parent = true
+position = Vector2(576, 403.19998)
+scale = Vector2(1.152, 1.1519998)
+texture = ExtResource("5_km7eu")
